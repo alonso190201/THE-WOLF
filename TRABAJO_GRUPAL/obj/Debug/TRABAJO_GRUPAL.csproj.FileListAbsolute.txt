@@ -1,0 +1,14 @@
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\bin\Debug\TRABAJO_GRUPAL.exe.config
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\bin\Debug\TRABAJO_GRUPAL.exe
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\bin\Debug\TRABAJO_GRUPAL.pdb
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.csproj.AssemblyReference.cache
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.Form1.resources
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.Properties.Resources.resources
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.csproj.GenerateResource.cache
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.csproj.CoreCompileInputs.cache
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.exe
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.pdb
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.Form2.resources
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.Form3.resources
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.Form4.resources
+C:\Users\alons\source\repos\TRABAJO_GRUPAL\obj\Debug\TRABAJO_GRUPAL.Form5.resources
